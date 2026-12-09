@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daieai3.github.io/wangchiguasu/sitemap.xml
